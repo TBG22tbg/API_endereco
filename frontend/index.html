@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+ 
+  <title>Consulta de CEP</title>
+ 
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <section class="card">
+      <h1>Consulta de Endereço</h1>
+ 
+      <p class="descricao">
+        Digite o CEP e os dados do endereço serão preenchidos automaticamente.
+      </p>
+ 
+      <form>
+        <label for="cep">CEP</label>
+        <input
+          type="text"
+          id="cep"
+          placeholder="Digite o CEP"
+          maxlength="9"
+        />
+ 
+        <label for="rua">Rua</label>
+        <input type="text" id="rua" disabled />
+ 
+        <label for="bairro">Bairro</label>
+        <input type="text" id="bairro" disabled />
+ 
+        <label for="cidade">Cidade</label>
+        <input type="text" id="cidade" disabled />
+ 
+        <label for="estado">Estado</label>
+        <input type="text" id="estado" disabled />
+ 
+        <p id="mensagem"></p>
+      </form>
+    </section>
+  </main>
+ 
+  <script src="script.js"></script>
+</body>
+</html>
